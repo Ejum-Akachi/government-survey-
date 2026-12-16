@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>survey-form</title>
+    <style>
+        body{
+            background-color: blue;
+        }
+    </style>
+</head>
+
+<h1>GOVERNMENT STUDIES SURVEY FORM</h1>
+ 
+   <input type="text" placeholder="enter your full name" style="color: darkmagenta;">
+<br><br>
+
+<input type="text" placeholder="enter your class" style="color: blueviolet;">
+<br><br>
+
+<input type="text" placeholder="enter your age" style="color: aqua;">
+<br><br>
+
+<input type="sex" placeholder="enter your gender" style="color: brown;">
+<br><br>
+
+<input type="text" placeholder="enter your country" style="color: cornflowerblue;">
+<br><br>
+
+<b>INSTRUCTION:pick one from each option</b>
+<ol>
+<!--radio button-->
+  <li><fieldset>
+<legend>I UNDERSTAND WHAT GOVERNMENT MEANS</legend>
+<label><input type="radio" name="government1" value="SA">SA</label>
+<label><input type="radio" name="government1" value="A">A</label>
+<label><input type="radio" name="government1" value="D">D</label>
+<label><input type="radio" name="government1" value="SD">SD</label>
+</fieldset></li>
+<br><br>
+
+ <li><fieldset>
+<legend>GOVERNMENT IS IMPORTANT IN A COUNTRY</legend>
+<label><input type="radio" name="government2" value="SA">SA</label>
+<label><input type="radio" name="government2" value="A">A</label>
+<label><input type="radio" name="government2" value="D">D</label>
+<label><input type="radio" name="government2" value="SD">SD</label>
+</fieldset></li>
+<br><br>
+
+<li><Fieldset>
+<legend>I KNOW THE THREE ARMS OF GOVERNMENT</legend>
+<label><input type="radio" name="government3" value="SA">SA</label>
+<label><input type="radio" name="government3" value="A">A</label>
+<label><input type="radio" name="government3" value="D">D</label>
+<label><input type="radio" name="government3" value="SD">SD</label>
+</Fieldset></li>
+<br><br>
+
+<li><fieldset>
+<legend>EVERY CITIZEN SHOULD OBEY THE LAW</legend>
+<label><input type="radio" name="government4" value="SA">SA</label>
+<label><input type="radio" name="government4" value="A">A</label>
+<label><input type="radio" name="government4" value="D">D</label>
+<label><input type="radio" name="government4" value="SD">SD</label>
+</fieldset></li>
+<br><br>
+
+<li>
+<Fieldset>
+<Legend>DEMOCRACY IS THE BEST FORM OF GOVERNMENT</Legend>
+<label><input type="radio" name="government5" value="SA">SA</label>
+<label><input type="radio" name="government5" value="A">A</label>
+<label><input type="radio" name="government5" value="D">D</label>
+<label><input type="radio" name="government5" value="SD">SD</label>
+</Fieldset></li>
+<br><br>
+
+<li><Fieldset>
+<legend>NO ONE IS ABOVE THE LAW</legend>
+<label><input type="radio" name="government6" value="SA">SA</label>
+<label><input type="radio" name="government6" value="A">A</label>
+<label><input type="radio" name="government6" value="D">D</label>
+<label><input type="radio" name="government6" value="SD">SD</label>
+</Fieldset></li>
+<br><br>
+
+<li><Fieldset>
+<legend>THE GOVERNMENT RESPECTS HUMAN RIGHTS</legend>
+<label><input type="radio" name="government7" value="SA">SA</label>
+<label><input type="radio" name="government7" value="A">A</label>
+<label><input type="radio" name="government7" value="D">D</label>
+<label><input type="radio" name="government7" value="SD">SD</label>
+</Fieldset></li>
+<br><br>
+
+<li><Fieldset>
+<legend>THE 1999 CONSTITUTION SHOULD BE AMENDED</legend>
+<label><input type="radio" name="government8" value="SA">SA</label>
+<label><input type="radio" name="government8" value="A">A</label>
+<label><input type="radio" name="government8" value="D">D</label>
+<label><input type="radio" name="government8" value="SD">SD</label>
+</Fieldset></li>
+<br><br>
+
+<li><fieldset style="color: rosybrown;">
+<Legend>INEC SHOULD CONDUCT FREE,FAIR AND CREDIBLE ELECTION</Legend>
+<label><input type="radio" name="government9" value="SA">SA</label>
+<label><input type="radio" name="government9" value="A">A</label>
+<label><input type="radio" name="government9" value="D">D</label>
+<label><input type="radio" name="government9" value="SD">SD</label>
+</fieldset></li>
+<br><br>
+
+<li><fieldset>
+<Legend>THE JUDITIARY IN NIGERIA IS TRULY INDEPENDENT</Legend>
+<label><input type="radio" name="government10" value="SA">SA</label>
+<label><input type="radio" name="government10" value="A">A</label>
+<label><input type="radio" name="government10" value="D">D</label>
+<label><input type="radio" name="government10" value="SD">SD</label>
+</fieldset></li>
+<br><br>
+
+<li><fieldset>
+<legend>FREEDOM OF SPEECH IS RESPECTED</legend>
+<label><input type="radio" name="government11" value="SA">SA</label>
+<label><input type="radio" name="government11" value="A">A</label>
+<label><input type="radio" name="government11" value="D">D</label>
+<label><input type="radio" name="government11" value="SD">SD</label>
+</fieldset></li>
+<br><br>
+
+<li>
+<fieldset>
+<legend>POLITICAL PARTIES IN NIGERIA HAVE CLEAR IDEOLOGIES</legend>
+<label><input type="radio" name="government12" value="SA">SA</label>
+<label><input type="radio" name="government12" value="A">A</label>
+<label><input type="radio" name="government12" value="D">D</label>
+<label><input type="radio" name="government12" value="SD">SD</label>
+</fieldset>
+</li>
+<br><br>
+
+<li><fieldset>
+<legend>YOUTH CAN CONTEST FOR PRESIDENT AT AGE 30</legend>
+<label><input type="radio" name="government13" value="SA">SA</label>
+<label><input type="radio" name="government13" value="A">A</label>
+<label><input type="radio" name="government13" value="D">D</label>
+<label><input type="radio" name="government13" value="SD">SD</label>
+</fieldset>
+</li>
+<br><br>
+
+<li><fieldset>
+    <legend>WOMEN ARE WELL REPRESENTED</legend>
+    <label><input type="radio" name="government14" value="SA">SA</label>
+<label><input type="radio" name="government14" value="A">A</label>
+<label><input type="radio" name="government14" value="D">D</label>
+<label><input type="radio" name="government14" value="SD">SD</label>
+</fieldset></li>
+<br><br>
+
+<li><fieldset>
+<legend>CITIZENS MUST PAY TAX</legend>
+<label><input type="radio" name="government15" value="SA">SA</label>
+<label><input type="radio" name="government15" value="A">A</label>
+<label><input type="radio" name="government15" value="D">D</label>
+<label><input type="radio" name="government15" value="SD">SD</label>
+</fieldset></li>
+<br><br>
+
+<li><fieldset>
+    <legend>SEPARATION OF POWER PREVENTS ABUSE</legend>
+<label><input type="radio" name="government16" value="SA">SA</label>
+<label><input type="radio" name="government16" value="A">A</label>
+<label><input type="radio" name="government16" value="D">D</label>
+<label><input type="radio" name="government16" value="SD">SD</label>
+</fieldset></li>
+<br><br>
+
+<li><fieldset>
+    <legend>FEDRALISM UNITES ETHNIC GROUPS</legend>
+<label><input type="radio" name="government17" value="SA">SA</label>
+<label><input type="radio" name="government17" value="A">A</label>
+<label><input type="radio" name="government17" value="D">D</label>
+<label><input type="radio" name="government17" value="SD">SD</label>
+</fieldset></li>
+<br><br>
+
+<li><fieldset>
+    <legend>THE RULE OF LAW APPLIES EQUALLY TO ALL</legend>
+<label><input type="radio" name="government18" value="SA">SA</label>
+<label><input type="radio" name="government18" value="A">A</label>
+<label><input type="radio" name="government18" value="D">D</label>
+<label><input type="radio" name="government18" value="SD">SD</label>
+</fieldset></li>
+<br><br>
+
+<li><fieldset style="color: blueviolet;">
+    <Legend>GOOD GOVERNANCE WILL REDUCE PORVERTY IN NIGERIA </Legend>
+<label><input type="radio" name="government19" value="SA">SA</label>
+<label><input type="radio" name="government19" value="A">A</label>
+<label><input type="radio" name="government19" value="D">D</label>
+<label><input type="radio" name="government19" value="SD">SD</label>
+</fieldset></li>
+<br><br>
+
+<li><fieldset>
+<legend>NIGERIA SHOULD USE PARLIAMENTRY SYSTEM</legend>
+<label><input type="radio" name="government20" value="SA">SA</label>
+<label><input type="radio" name="government20" value="A">A</label>
+<label><input type="radio" name="government20" value="D">D</label>
+<label><input type="radio" name="government20" value="SD">SD</label>
+</fieldset></li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</ol>
+
+    
+</body>
+</html>
